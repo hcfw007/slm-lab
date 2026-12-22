@@ -1,0 +1,39 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Datasets & private data (never commit raw/processed data)
+data/
+datasets/
+*.jsonl
+*.parquet
+*.csv
+*.tsv
+*.sqlite
+*.db
+
+# Model weights, checkpoints & training artifacts
+checkpoints/
+outputs/
+runs/
+wandb/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+*.gguf
+
+# Environment secrets & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,30 @@
+[project]
+name = "slm-lab"
+version = "0.1.0"
+description = "Small Language Model (SLM) training, fine-tuning, and evaluation lab"
+readme = "README.md"
+authors = [
+    { name = "NickWang", email = "13669999+hcfw007@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+    "torch>=2.16.0",
+]
+
+[project.scripts]
+slm-lab = "slm_lab:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[[tool.uv.index]]
+name = "pytorch-cu134"
+url = "https://download.pytorch.org/whl/cu134"
+explicit = true
+
+[tool.uv.sources]
+torch = [
+  { index = "pytorch-cu134", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
+]
